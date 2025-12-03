@@ -1,4 +1,27 @@
 {
-  "name": "solid-orquest",
-  "packageManager": "yarn@4.12.0"
+  "name": "@tirio/solid-orquest",
+  "version": "0.1.0",
+  "description": "Type-safe event orchestration & state management extracted from production e-commerce",
+  "keywords": ["state-management", "solidjs", "typescript", "event-driven", "persistence", "session-storage", "local-storage", "orchestration"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "skipLibCheck": true,
+  "packageManager": "yarn@4.12.0",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "vscode": "yarn dlx @yarnpkg/sdks vscode"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "typescript": "^5.9.3"
+  }
 }

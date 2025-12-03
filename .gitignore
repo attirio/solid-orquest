@@ -1,4 +1,4 @@
-.yarn/*
+.yarn
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases
@@ -15,3 +15,13 @@ node_modules
 
 #!.yarn/cache
 .pnp.*
+
+*.md
+!README.md
+!README_DEV.md
+!WORK_PLAN.md
+
+dist/
+
+.vscode
+
